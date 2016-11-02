@@ -42,6 +42,8 @@ Die folgenden zwei Bilder geben Vorschläge, wie eine Verteilung aussehen könnt
 
 ###Rollenverteilung mit Aufdecken der Rollen nach Tod:
 Jede Spezialrolle wird immer auch als Dorfbewohner gezählt. So ergibt sich folgende beispielhafte Rollenverteilung:
-![](https://postimg.org/image/yfxuk084r/)
+
+
+![](https://s17.postimg.org/ysp8q6qen/infopic1.png)
 
 
