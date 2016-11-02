@@ -30,7 +30,18 @@ Die Verliebten werden in der ersten Nacht von Amor bestimmt. Die Verliebten beha
 ###Gärtner
 Der Gärtner ist ein normaler Dorfbewohner. Lediglich für den Seher wird es irrtümlich als Werwolf gezeigt.
 
+###Der Narr
+Der Narr ist ein spezieller Dorfbewohner. Sein persönliches Ziel ist, am Tag von den Dorfbewohnern gehängt zu werden. Schafft er dies, hat er das Spiel für sich gewonnen und darf weiter an der Diskussion teilnehmen, allerdings nicht mehr abstimmen.
+
 ###Ur-Werwolf
 Der Ur-Werwolf ist ein Werwolf. In der ersten Nacht wacht er alleine auf und bestimmt eine beliebige andere Person, die damit auch zu einem Werwolf wird. Es kann passieren, dass sie dabei eine Person bestimmt, die sowieso schon Werwolf ist.
+
+##Rollenverteilung und Anzahl
+Die Frage, wie viele Werwölfe mitspielen und wie viele Sonderrollen gewählt werden ist von mehreren Parametern abhängig. Als grundsätzliche Orientierung gilt, je weniger Spieler, desto weniger Sonderrollen. Jedoch ist nicht nur die reine Spieleranzahl entscheidend sondern auch die weiteren Regeln, die für den Spielverlauf festgelegt worden sind. Werden beispielsweise die Rollen nach dem Tod nicht offenbart, dann ist es für die Dorfbewohner deutlich schwerer herauszufinden, wie viele Werwölfe noch im Spiel sind. Das macht das Spiel deutlich komplizierter. Daher sollte man in diesem Fall nur wenig Werwölfe, dafür aber starke Sonderrollen zulassen. Auch die Erfahrung der Spieler ist an dieser Stelle wichtig. Sonderrollen wie Amor, der Narr oder der Gärtner machen es schwieriger Verbindungen unter den Spielern zu erkennen und richtig zu deuten. Um das Spiel für alle spaßig und interessant zu gestalten, ist also ein Mittelweg gefragt.
+Die folgenden zwei Bilder geben Vorschläge, wie eine Verteilung aussehen könnte.
+
+###Rollenverteilung mit Aufdecken der Rollen nach Tod:
+Jede Spezialrolle wird immer auch als Dorfbewohner gezählt. So ergibt sich folgende beispielhafte Rollenverteilung:
+![](https://postimg.org/image/yfxuk084r/)
 
 
