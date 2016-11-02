@@ -7,7 +7,7 @@ Bei dem Spiel gibt es eine Vielzahl an Rollen, die abhängig von der Anzahl der 
 Dorfbewohner bilden die Basisrolle des Spiels. Sie verfügen über keine speziellen Fähigkeiten und schlafen die Nacht durch. Ihr Ziel ist, alle Werwölfe aus dem Dorf zu erhängen.
 
 ###Werwolf
-Die Werwölfe sind die direkten Spielkontrahenten zu den Dorfbewohnern. Werwölfe wachen in der Nach gemeinsam auf und dürfen sich ein Opfer unter den anderen Spielern suchen. Ihr Ziel ist, alle anderen zu töten.
+Die Werwölfe sind die direkten Spielkontrahenten zu den Dorfbewohnern. Werwölfe wachen in der Nacht gemeinsam auf und dürfen sich ein Opfer unter den anderen Spielern suchen. Ihr Ziel ist, alle anderen zu töten.
 
 ###Seher
 Der Seher ist eine Spezialrolle. Er erwacht in der Nacht, wenn er dazu aufgefordert wird, und darf eine Person auswählen, deren Rolle(gut oder böse) er erfahren möchte. Sofern kein Gärtner im Spiel ist, der dem Seher irrtümlicherweise als Werwolf angezeigt wird, ist diese Information immer korrekt.
