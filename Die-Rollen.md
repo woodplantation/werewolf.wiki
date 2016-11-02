@@ -21,6 +21,9 @@ Die Hexe ist eine Spezialrolle. Sie erwacht in der Nacht, wenn sie dazu aufgefor
 ## Rollen - Erweitert
 Für mehr Spieler oder für komplexere Runden gibt es eine Reihe von Spezialrollen, die mehr Komplexität in das Dorfleben bringen.
 
+###Beschützer
+Der Beschützer ist eine Spezialrolle. Er erwacht jede Nacht und darf eine Person beschützen(die Werwölfe wissen nicht, welche Person geschützt wird). Diese kann nicht von den Wölfen getötet werden. Der Beschützer darf nicht zwei Nächte infolge die gleiche Person schützen. 
+
 ###Amor
 Amor ist eine Spezialrolle. Er erwacht nur ein einziges Mal in der ersten Nacht und bestimmt zwei Personen, die sich ineinander verlieben. Diese Personen werden darüber informiert und sind von da an verliebt, was sie zu neuen Spezialrollen werden lässt.
 
