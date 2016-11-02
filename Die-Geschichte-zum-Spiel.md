@@ -1,0 +1,2 @@
+## Motivation
+Was ist passiert? Wie konnte es soweit kommen, dass Werwölfe in unserem geliebten kleinen Dorf ihr Unwesen treiben und uns in Angst und Schrecken versetzen? Wieso entfalten die Werwölfe nur in der Nacht ihr wahres Wesen und schaffen es, am Tag unerkannt unter uns zu weilen? 
